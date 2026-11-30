@@ -40,7 +40,11 @@ Three related terms are easy to confuse:
 ::: {.callout-note}
 The DOI above is itself a URI (and, in its `https://doi.org/...` form, a URL). It is a PID because of the infrastructure and commitment behind it, not because of its syntax.
 :::
- 
+ ::: {.callout-tip title="PIDs in a nutshell"} 
+
+The persistent part of a PID is the identifier itself, which stays the same over time. The object it identifies, however, can change: it may move to a new location, and its content may even be updated. If the object is deleted, the PID continues to exist and still leads to a record of what happened to it.
+
+:::
 ## How does a PID work?
 
 A PID typically works through a resolution system or resolver:
