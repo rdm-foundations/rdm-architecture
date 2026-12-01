@@ -270,6 +270,19 @@ Both belong to the same prefix (`10.5281`, which is owned by Zenodo) but identif
 
 When a DOI is registered, the system checks the central registry to ensure that the full identifier has not already been assigned.
 
+#### Who Mints the PID
+
+Minting a PID is a shared commitment between the PID infrastructure and the organisation that holds the prefix.
+
+The PID infrastructure (see [PID services](pid-services.qmd)) provides the technical means to create and store PIDs and to resolve them. It runs the registry, ensures that identifiers are globally unique, and operates the resolver that redirects users to the current location of an object.
+
+The prefix holder decides which objects receive an identifier and creates the PID records. A prefix holder is often a repository, but it can just as well be a research group, a project, or an individual institution. Basically, anyone who has obtained a prefix from a registration agency can mint PIDs.
+
+With this ability comes a responsibility: the prefix holder is accountable for keeping the information stored with the PID up to date. This includes the URL of the object or its landing page, as well as the other metadata in the PID record. If the object moves, is replaced, or is deleted, the PID record has to be updated, for example by redirecting to a tombstone page. The infrastructure cannot do this on behalf of the prefix holder, because only the prefix holder knows where the object currently lives.
+
+::: {.callout-tip title="Who does what?"}
+The infrastructure keeps the PID *resolvable*. The prefix holder keeps the PID *accurate*. Both are needed for a PID to remain persistent.
+:::
 
 ### Summary
 
