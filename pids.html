@@ -631,6 +631,26 @@ Figure&nbsp;8.2: No‑PID Lifecycle (Direct URL → Link Rot) vs PID Lifecycle (
 <h4 class="anchored" data-anchor-id="registry-validation">4. Registry Validation</h4>
 <p>When a DOI is registered, the system checks the central registry to ensure that the full identifier has not already been assigned.</p>
 </section>
+<section id="who-mints-the-pid" class="level4">
+<h4 class="anchored" data-anchor-id="who-mints-the-pid">Who Mints the PID</h4>
+<p>Minting a PID is a shared commitment between the PID infrastructure and the organisation that holds the prefix.</p>
+<p>The PID infrastructure (see <a href="./pid-services.html">PID services</a>) provides the technical means to create and store PIDs and to resolve them. It runs the registry, ensures that identifiers are globally unique, and operates the resolver that redirects users to the current location of an object.</p>
+<p>The prefix holder decides which objects receive an identifier and creates the PID records. A prefix holder is often a repository, but it can just as well be a research group, a project, or an individual institution. Basically, anyone who has obtained a prefix from a registration agency can mint PIDs.</p>
+<p>With this ability comes a responsibility: the prefix holder is accountable for keeping the information stored with the PID up to date. This includes the URL of the object or its landing page, as well as the other metadata in the PID record. If the object moves, is replaced, or is deleted, the PID record has to be updated, for example by redirecting to a tombstone page. The infrastructure cannot do this on behalf of the prefix holder, because only the prefix holder knows where the object currently lives.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Who does what?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The infrastructure keeps the PID <em>resolvable</em>. The prefix holder keeps the PID <em>accurate</em>. Both are needed for a PID to remain persistent.</p>
+</div>
+</div>
+</section>
 <section id="summary" class="level3">
 <h3 class="anchored" data-anchor-id="summary">Summary</h3>
 <p>Global uniqueness is ensured through:</p>
