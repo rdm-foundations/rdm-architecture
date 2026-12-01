@@ -261,7 +261,7 @@ Both belong to the same prefix (`10.5281`, which is owned by Zenodo) but identif
 
 When a DOI is registered, the system checks the central registry to ensure that the full identifier has not already been assigned.
 
-#### Who Mints the PID?
+#### Who Mints the PID
 
 Minting a PID is a shared commitment between the PID infrastructure and the organisation that holds the prefix.
 
